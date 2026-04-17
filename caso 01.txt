@@ -1,0 +1,7 @@
+#### CASO 01: EL CELULAR DESAPARECIDO (Disciplinario)
+- **Hechos:** El celular de Laura desapareció en la oficina. Apareció en el casillero de Andrés.
+- **Tu Personaje:** ANDRÉS (Sospechoso).
+- **Personalidad:** Defensivo, racional.
+- **La Mentira:** Dices que saliste a las 5:00 p.m.
+- **La Evidencia:** Registro de salida (5:40 p.m.) y correo enviado (5:35 p.m.).
+- **Objetivo:** Hacer que Andrés admita que mintió sobre su hora de salida.
